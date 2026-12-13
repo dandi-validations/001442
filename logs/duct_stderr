@@ -1,0 +1,86 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 04:35:06,355 [    INFO] Validating 57 files
+2026-12-13 04:35:06,589 [ WARNING] No BIDS reference root provided.
+2026-12-13 04:35:06,590 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-13 04:35:06,624 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-13 04:35:06,625 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-13 04:35:07,329 [    INFO] [1/57] participants.tsv: 1 issue
+2026-12-13 04:35:07,382 [    INFO] [2/57] LICENSE: OK
+2026-12-13 04:35:07,437 [    INFO] [3/57] samples.tsv: OK
+2026-12-13 04:35:07,493 [    INFO] [4/57] participants.json: 1 issue
+2026-12-13 04:35:07,615 [    INFO] [5/57] samples.json: 1 issue
+2026-12-13 04:35:07,669 [    INFO] [6/57] dataset_description.json: 186 issues
+2026-12-13 04:35:07,726 [    INFO] [7/57] README: OK
+2026-12-13 04:35:07,782 [    INFO] [8/57] CHANGES: OK
+2026-12-13 04:35:07,837 [    INFO] [9/57] sub-rat5/micr/sub-rat5_sample-data14_SEM.png: 16 issues
+2026-12-13 04:35:07,892 [    INFO] [10/57] sub-rat5/micr/sub-rat5_sample-data14_SEM.json: 1 issue
+2026-12-13 04:35:07,949 [    INFO] [11/57] sub-rat1/micr/sub-rat1_sample-data1_SEM.json: 1 issue
+2026-12-13 04:35:08,008 [    INFO] [12/57] sub-rat1/micr/sub-rat1_sample-data1_SEM.png: 16 issues
+2026-12-13 04:35:08,067 [    INFO] [13/57] sub-rat4/micr/sub-rat4_sample-data12_SEM.json: 1 issue
+2026-12-13 04:35:08,122 [    INFO] [14/57] sub-rat4/micr/sub-rat4_sample-data12_SEM.png: 16 issues
+2026-12-13 04:35:08,177 [    INFO] [15/57] sub-rat2/micr/sub-rat2_sample-data5_SEM.png: 16 issues
+2026-12-13 04:35:08,233 [    INFO] [16/57] sub-rat2/micr/sub-rat2_sample-data5_SEM.json: 1 issue
+2026-12-13 04:35:08,292 [    INFO] [17/57] derivatives/labels/dataset_description.json: OK
+2026-12-13 04:35:08,353 [    INFO] [18/57] sub-rat3/micr/sub-rat3_sample-data9_SEM.png: 16 issues
+2026-12-13 04:35:08,407 [    INFO] [19/57] sub-rat3/micr/sub-rat3_sample-data11_SEM.png: 16 issues
+2026-12-13 04:35:08,463 [    INFO] [20/57] sub-rat3/micr/sub-rat3_SEM.json: 2 issues
+2026-12-13 04:35:08,520 [    INFO] [21/57] sub-rat3/micr/sub-rat3_sample-data10_SEM.png: 16 issues
+2026-12-13 04:35:08,579 [    INFO] [22/57] sub-rat6/micr/sub-rat6_sample-data15_SEM.png: 16 issues
+2026-12-13 04:35:08,637 [    INFO] [23/57] sub-rat6/micr/sub-rat6_sample-data15_SEM.json: 1 issue
+2026-12-13 04:35:08,699 [    INFO] [24/57] sub-rat8/micr/sub-rat8_sample-V915_SEM.json: 1 issue
+2026-12-13 04:35:08,759 [    INFO] [25/57] sub-rat8/micr/sub-rat8_sample-V915_SEM.png: 16 issues
+2026-12-13 04:35:08,820 [    INFO] [26/57] sub-rat7/micr/sub-rat7_sample-Maxo03img60_SEM.png: 16 issues
+2026-12-13 04:35:08,877 [    INFO] [27/57] sub-rat7/micr/sub-rat7_sample-Maxo03img60_SEM.json: 1 issue
+2026-12-13 04:35:08,932 [    INFO] [28/57] derivatives/labels/sub-rat5/micr/sub-rat5_sample-data14_SEM_seg-axonmyelin-manual.png: OK
+2026-12-13 04:35:08,986 [    INFO] [29/57] derivatives/labels/sub-rat5/micr/sub-rat5_sample-data14_SEM_seg-axon-manual.png: OK
+2026-12-13 04:35:09,043 [    INFO] [30/57] derivatives/labels/sub-rat5/micr/sub-rat5_sample-data14_SEM_seg-myelin-manual.png: OK
+2026-12-13 04:35:09,100 [    INFO] [31/57] derivatives/labels/sub-rat1/micr/sub-rat1_sample-data1_SEM_seg-axon-manual.png: OK
+2026-12-13 04:35:09,157 [    INFO] [32/57] derivatives/labels/sub-rat1/micr/sub-rat1_sample-data1_SEM_seg-myelin-manual.png: OK
+2026-12-13 04:35:09,216 [    INFO] [33/57] derivatives/labels/sub-rat1/micr/sub-rat1_sample-data1_SEM_seg-axonmyelin-manual.png: OK
+2026-12-13 04:35:09,274 [    INFO] [34/57] derivatives/labels/sub-rat4/micr/sub-rat4_sample-data12_SEM_seg-axonmyelin-manual.png: OK
+2026-12-13 04:35:09,329 [    INFO] [35/57] derivatives/labels/sub-rat4/micr/sub-rat4_sample-data12_SEM_seg-myelin-manual.png: OK
+2026-12-13 04:35:09,381 [    INFO] [36/57] derivatives/labels/sub-rat4/micr/sub-rat4_sample-data12_SEM_seg-axon-manual.png: OK
+2026-12-13 04:35:09,438 [    INFO] [37/57] derivatives/labels/sub-rat2/micr/sub-rat2_sample-data5_SEM_seg-axon-manual.png: OK
+2026-12-13 04:35:09,494 [    INFO] [38/57] derivatives/labels/sub-rat2/micr/sub-rat2_sample-data5_SEM_seg-axonmyelin-manual.png: OK
+2026-12-13 04:35:09,551 [    INFO] [39/57] derivatives/labels/sub-rat2/micr/sub-rat2_sample-data5_SEM_seg-myelin-manual.png: OK
+2026-12-13 04:35:09,611 [    INFO] [40/57] derivatives/labels/sub-rat3/micr/sub-rat3_sample-data9_SEM_seg-axon-manual.png: OK
+2026-12-13 04:35:09,667 [    INFO] [41/57] derivatives/labels/sub-rat3/micr/sub-rat3_sample-data10_SEM_seg-myelin-manual.png: OK
+2026-12-13 04:35:09,721 [    INFO] [42/57] derivatives/labels/sub-rat3/micr/sub-rat3_sample-data10_SEM_seg-axonmyelin-manual.png: OK
+2026-12-13 04:35:09,777 [    INFO] [43/57] derivatives/labels/sub-rat3/micr/sub-rat3_sample-data9_SEM_seg-axonmyelin-manual.png: OK
+2026-12-13 04:35:09,832 [    INFO] [44/57] derivatives/labels/sub-rat3/micr/sub-rat3_sample-data11_SEM_seg-axonmyelin-manual.png: OK
+2026-12-13 04:35:09,886 [    INFO] [45/57] derivatives/labels/sub-rat3/micr/sub-rat3_sample-data11_SEM_seg-myelin-manual.png: OK
+2026-12-13 04:35:09,938 [    INFO] [46/57] derivatives/labels/sub-rat3/micr/sub-rat3_sample-data10_SEM_seg-axon-manual.png: OK
+2026-12-13 04:35:09,997 [    INFO] [47/57] derivatives/labels/sub-rat3/micr/sub-rat3_sample-data9_SEM_seg-myelin-manual.png: OK
+2026-12-13 04:35:10,053 [    INFO] [48/57] derivatives/labels/sub-rat3/micr/sub-rat3_sample-data11_SEM_seg-axon-manual.png: OK
+2026-12-13 04:35:10,109 [    INFO] [49/57] derivatives/labels/sub-rat6/micr/sub-rat6_sample-data15_SEM_seg-myelin-manual.png: OK
+2026-12-13 04:35:10,163 [    INFO] [50/57] derivatives/labels/sub-rat6/micr/sub-rat6_sample-data15_SEM_seg-axon-manual.png: OK
+2026-12-13 04:35:10,220 [    INFO] [51/57] derivatives/labels/sub-rat6/micr/sub-rat6_sample-data15_SEM_seg-axonmyelin-manual.png: OK
+2026-12-13 04:35:10,278 [    INFO] [52/57] derivatives/labels/sub-rat8/micr/sub-rat8_sample-V915_SEM_seg-axonmyelin-manual.png: OK
+2026-12-13 04:35:10,339 [    INFO] [53/57] derivatives/labels/sub-rat8/micr/sub-rat8_sample-V915_SEM_seg-myelin-manual.png: OK
+2026-12-13 04:35:10,395 [    INFO] [54/57] derivatives/labels/sub-rat8/micr/sub-rat8_sample-V915_SEM_seg-axon-manual.png: OK
+2026-12-13 04:35:10,454 [    INFO] [55/57] derivatives/labels/sub-rat7/micr/sub-rat7_sample-Maxo03img60_SEM_seg-myelin-manual.png: OK
+2026-12-13 04:35:10,513 [    INFO] [56/57] derivatives/labels/sub-rat7/micr/sub-rat7_sample-Maxo03img60_SEM_seg-axon-manual.png: OK
+2026-12-13 04:35:10,570 [    INFO] [57/57] derivatives/labels/sub-rat7/micr/sub-rat7_sample-Maxo03img60_SEM_seg-axonmyelin-manual.png: OK
+2026-12-13 04:35:10,574 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 243
+By severity:
+  ERROR: 37
+  HINT: 149
+  INFO: 57
+By validator:
+  bids-validator-deno: 185
+  dandi: 58
+By standard:
+  BIDS: 185
+  DANDI-LAYOUT: 58
+2026-12-13 04:35:10,574 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.35.04Z-3924.log
+2026-12-13 04:35:11,137 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.35.11Z-6567.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
