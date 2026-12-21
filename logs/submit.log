@@ -1,0 +1,221 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-21T20:30:39+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-21T20:30:39+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3: dandi validate (streaming) of Dandiset 001442 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001442 --output ./derivatives bash './code/run.sh' '.' '001442' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001442/draft/dandiset.yaml?versionId=GNolvCAjij5NJZRCmnDU2.nXG9oGw68G'"...
+2026-12-21T20:30:39+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001442 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/README (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/CHANGES (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/LICENSE (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat1/micr/sub-rat1_sample-data1_SEM_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat1/micr/sub-rat1_sample-data1_SEM_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat1/micr/sub-rat1_sample-data1_SEM_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat2/micr/sub-rat2_sample-data5_SEM_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat2/micr/sub-rat2_sample-data5_SEM_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat2/micr/sub-rat2_sample-data5_SEM_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat3/micr/sub-rat3_sample-data10_SEM_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat3/micr/sub-rat3_sample-data10_SEM_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat3/micr/sub-rat3_sample-data10_SEM_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat3/micr/sub-rat3_sample-data11_SEM_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat3/micr/sub-rat3_sample-data11_SEM_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat3/micr/sub-rat3_sample-data11_SEM_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat3/micr/sub-rat3_sample-data9_SEM_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat3/micr/sub-rat3_sample-data9_SEM_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat4/micr/sub-rat4_sample-data12_SEM_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat3/micr/sub-rat3_sample-data9_SEM_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat4/micr/sub-rat4_sample-data12_SEM_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat4/micr/sub-rat4_sample-data12_SEM_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat5/micr/sub-rat5_sample-data14_SEM_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat5/micr/sub-rat5_sample-data14_SEM_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat5/micr/sub-rat5_sample-data14_SEM_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat6/micr/sub-rat6_sample-data15_SEM_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat6/micr/sub-rat6_sample-data15_SEM_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat6/micr/sub-rat6_sample-data15_SEM_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat7/micr/sub-rat7_sample-Maxo03img60_SEM_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat7/micr/sub-rat7_sample-Maxo03img60_SEM_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat8/micr/sub-rat8_sample-V915_SEM_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat7/micr/sub-rat7_sample-Maxo03img60_SEM_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat8/micr/sub-rat8_sample-V915_SEM_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/samples.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/derivatives/labels/sub-rat8/micr/sub-rat8_sample-V915_SEM_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/participants.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/participants.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/samples.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/sub-rat1/micr/sub-rat1_sample-data1_SEM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/sub-rat2/micr/sub-rat2_sample-data5_SEM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/sub-rat1/micr/sub-rat1_sample-data1_SEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/sub-rat2/micr/sub-rat2_sample-data5_SEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/sub-rat3/micr/sub-rat3_SEM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/sub-rat3/micr/sub-rat3_sample-data10_SEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/sub-rat4/micr/sub-rat4_sample-data12_SEM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/sub-rat3/micr/sub-rat3_sample-data11_SEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/sub-rat3/micr/sub-rat3_sample-data9_SEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/sub-rat4/micr/sub-rat4_sample-data12_SEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/sub-rat5/micr/sub-rat5_sample-data14_SEM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/sub-rat6/micr/sub-rat6_sample-data15_SEM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/sub-rat5/micr/sub-rat5_sample-data14_SEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/sub-rat7/micr/sub-rat7_sample-Maxo03img60_SEM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/sub-rat6/micr/sub-rat6_sample-data15_SEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/sub-rat8/micr/sub-rat8_sample-V915_SEM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/sub-rat7/micr/sub-rat7_sample-Maxo03img60_SEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/sub-rat8/micr/sub-rat8_sample-V915_SEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001442/dataset_description.json (file) [registered URL]
+action summary:
+  fromkey (ok: 57)
+Registered 57 of 57 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001442 (--missing-file-content=stream, -J 8) ===
+2026-12-21 20:30:46,426 [    INFO] Validating 57 files
+2026-12-21 20:30:46,679 [ WARNING] No BIDS reference root provided.
+2026-12-21 20:30:46,679 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-21 20:30:46,717 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-21 20:30:46,718 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-21 20:30:47,614 [    INFO] [1/57] participants.tsv: 1 issue
+2026-12-21 20:30:47,679 [    INFO] [2/57] README: OK
+2026-12-21 20:30:47,745 [    INFO] [3/57] samples.tsv: OK
+2026-12-21 20:30:47,808 [    INFO] [4/57] participants.json: 1 issue
+2026-12-21 20:30:47,873 [    INFO] [5/57] dataset_description.json: 186 issues
+2026-12-21 20:30:47,936 [    INFO] [6/57] samples.json: 1 issue
+2026-12-21 20:30:48,002 [    INFO] [7/57] CHANGES: OK
+2026-12-21 20:30:48,066 [    INFO] [8/57] LICENSE: OK
+2026-12-21 20:30:48,133 [    INFO] [9/57] sub-rat7/micr/sub-rat7_sample-Maxo03img60_SEM.json: 1 issue
+2026-12-21 20:30:48,197 [    INFO] [10/57] sub-rat7/micr/sub-rat7_sample-Maxo03img60_SEM.png: 16 issues
+2026-12-21 20:30:48,263 [    INFO] [11/57] sub-rat8/micr/sub-rat8_sample-V915_SEM.png: 16 issues
+2026-12-21 20:30:48,327 [    INFO] [12/57] sub-rat8/micr/sub-rat8_sample-V915_SEM.json: 1 issue
+2026-12-21 20:30:48,395 [    INFO] [13/57] derivatives/labels/dataset_description.json: OK
+2026-12-21 20:30:48,464 [    INFO] [14/57] sub-rat6/micr/sub-rat6_sample-data15_SEM.json: 1 issue
+2026-12-21 20:30:48,528 [    INFO] [15/57] sub-rat6/micr/sub-rat6_sample-data15_SEM.png: 16 issues
+2026-12-21 20:30:48,594 [    INFO] [16/57] sub-rat3/micr/sub-rat3_sample-data10_SEM.png: 16 issues
+2026-12-21 20:30:48,659 [    INFO] [17/57] sub-rat3/micr/sub-rat3_sample-data9_SEM.png: 16 issues
+2026-12-21 20:30:48,721 [    INFO] [18/57] sub-rat3/micr/sub-rat3_sample-data11_SEM.png: 16 issues
+2026-12-21 20:30:48,785 [    INFO] [19/57] sub-rat3/micr/sub-rat3_SEM.json: 2 issues
+2026-12-21 20:30:48,854 [    INFO] [20/57] sub-rat4/micr/sub-rat4_sample-data12_SEM.json: 1 issue
+2026-12-21 20:30:48,919 [    INFO] [21/57] sub-rat4/micr/sub-rat4_sample-data12_SEM.png: 16 issues
+2026-12-21 20:30:48,987 [    INFO] [22/57] sub-rat5/micr/sub-rat5_sample-data14_SEM.json: 1 issue
+2026-12-21 20:30:49,053 [    INFO] [23/57] sub-rat5/micr/sub-rat5_sample-data14_SEM.png: 16 issues
+2026-12-21 20:30:49,121 [    INFO] [24/57] sub-rat1/micr/sub-rat1_sample-data1_SEM.png: 16 issues
+2026-12-21 20:30:49,187 [    INFO] [25/57] sub-rat1/micr/sub-rat1_sample-data1_SEM.json: 1 issue
+2026-12-21 20:30:49,256 [    INFO] [26/57] sub-rat2/micr/sub-rat2_sample-data5_SEM.png: 16 issues
+2026-12-21 20:30:49,319 [    INFO] [27/57] sub-rat2/micr/sub-rat2_sample-data5_SEM.json: 1 issue
+2026-12-21 20:30:49,383 [    INFO] [28/57] derivatives/labels/sub-rat7/micr/sub-rat7_sample-Maxo03img60_SEM_seg-myelin-manual.png: OK
+2026-12-21 20:30:49,449 [    INFO] [29/57] derivatives/labels/sub-rat7/micr/sub-rat7_sample-Maxo03img60_SEM_seg-axonmyelin-manual.png: OK
+2026-12-21 20:30:49,527 [    INFO] [30/57] derivatives/labels/sub-rat7/micr/sub-rat7_sample-Maxo03img60_SEM_seg-axon-manual.png: OK
+2026-12-21 20:30:49,604 [    INFO] [31/57] derivatives/labels/sub-rat8/micr/sub-rat8_sample-V915_SEM_seg-axonmyelin-manual.png: OK
+2026-12-21 20:30:49,682 [    INFO] [32/57] derivatives/labels/sub-rat8/micr/sub-rat8_sample-V915_SEM_seg-myelin-manual.png: OK
+2026-12-21 20:30:49,756 [    INFO] [33/57] derivatives/labels/sub-rat8/micr/sub-rat8_sample-V915_SEM_seg-axon-manual.png: OK
+2026-12-21 20:30:49,825 [    INFO] [34/57] derivatives/labels/sub-rat6/micr/sub-rat6_sample-data15_SEM_seg-myelin-manual.png: OK
+2026-12-21 20:30:49,891 [    INFO] [35/57] derivatives/labels/sub-rat6/micr/sub-rat6_sample-data15_SEM_seg-axon-manual.png: OK
+2026-12-21 20:30:49,962 [    INFO] [36/57] derivatives/labels/sub-rat6/micr/sub-rat6_sample-data15_SEM_seg-axonmyelin-manual.png: OK
+2026-12-21 20:30:50,031 [    INFO] [37/57] derivatives/labels/sub-rat3/micr/sub-rat3_sample-data10_SEM_seg-myelin-manual.png: OK
+2026-12-21 20:30:50,098 [    INFO] [38/57] derivatives/labels/sub-rat3/micr/sub-rat3_sample-data11_SEM_seg-axon-manual.png: OK
+2026-12-21 20:30:50,165 [    INFO] [39/57] derivatives/labels/sub-rat3/micr/sub-rat3_sample-data10_SEM_seg-axon-manual.png: OK
+2026-12-21 20:30:50,235 [    INFO] [40/57] derivatives/labels/sub-rat3/micr/sub-rat3_sample-data9_SEM_seg-myelin-manual.png: OK
+2026-12-21 20:30:50,301 [    INFO] [41/57] derivatives/labels/sub-rat3/micr/sub-rat3_sample-data11_SEM_seg-axonmyelin-manual.png: OK
+2026-12-21 20:30:50,368 [    INFO] [42/57] derivatives/labels/sub-rat3/micr/sub-rat3_sample-data9_SEM_seg-axonmyelin-manual.png: OK
+2026-12-21 20:30:50,429 [    INFO] [43/57] derivatives/labels/sub-rat3/micr/sub-rat3_sample-data9_SEM_seg-axon-manual.png: OK
+2026-12-21 20:30:50,494 [    INFO] [44/57] derivatives/labels/sub-rat3/micr/sub-rat3_sample-data10_SEM_seg-axonmyelin-manual.png: OK
+2026-12-21 20:30:50,562 [    INFO] [45/57] derivatives/labels/sub-rat3/micr/sub-rat3_sample-data11_SEM_seg-myelin-manual.png: OK
+2026-12-21 20:30:50,634 [    INFO] [46/57] derivatives/labels/sub-rat4/micr/sub-rat4_sample-data12_SEM_seg-axon-manual.png: OK
+2026-12-21 20:30:50,700 [    INFO] [47/57] derivatives/labels/sub-rat4/micr/sub-rat4_sample-data12_SEM_seg-myelin-manual.png: OK
+2026-12-21 20:30:50,765 [    INFO] [48/57] derivatives/labels/sub-rat4/micr/sub-rat4_sample-data12_SEM_seg-axonmyelin-manual.png: OK
+2026-12-21 20:30:50,834 [    INFO] [49/57] derivatives/labels/sub-rat5/micr/sub-rat5_sample-data14_SEM_seg-myelin-manual.png: OK
+2026-12-21 20:30:50,899 [    INFO] [50/57] derivatives/labels/sub-rat5/micr/sub-rat5_sample-data14_SEM_seg-axon-manual.png: OK
+2026-12-21 20:30:50,964 [    INFO] [51/57] derivatives/labels/sub-rat5/micr/sub-rat5_sample-data14_SEM_seg-axonmyelin-manual.png: OK
+2026-12-21 20:30:51,030 [    INFO] [52/57] derivatives/labels/sub-rat1/micr/sub-rat1_sample-data1_SEM_seg-axon-manual.png: OK
+2026-12-21 20:30:51,095 [    INFO] [53/57] derivatives/labels/sub-rat1/micr/sub-rat1_sample-data1_SEM_seg-myelin-manual.png: OK
+2026-12-21 20:30:51,158 [    INFO] [54/57] derivatives/labels/sub-rat1/micr/sub-rat1_sample-data1_SEM_seg-axonmyelin-manual.png: OK
+2026-12-21 20:30:51,225 [    INFO] [55/57] derivatives/labels/sub-rat2/micr/sub-rat2_sample-data5_SEM_seg-axonmyelin-manual.png: OK
+2026-12-21 20:30:51,295 [    INFO] [56/57] derivatives/labels/sub-rat2/micr/sub-rat2_sample-data5_SEM_seg-myelin-manual.png: OK
+2026-12-21 20:30:51,361 [    INFO] [57/57] derivatives/labels/sub-rat2/micr/sub-rat2_sample-data5_SEM_seg-axon-manual.png: OK
+2026-12-21 20:30:51,366 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 243
+By severity:
+  ERROR: 37
+  HINT: 149
+  INFO: 57
+By validator:
+  bids-validator-deno: 185
+  dandi: 58
+By standard:
+  BIDS: 185
+  DANDI-LAYOUT: 58
+2026-12-21 20:30:51,367 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.30.44Z-3787.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-21 20:30:52,117 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.30.52Z-6430.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001442/001442/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001442/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-21T20:30:56+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3: dandi validate (streaming) of Dandiset 001442 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001442 --output ./derivatives bash './code/run.sh' '.' '001442' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001442/draft/dandiset.yaml?versionId=GNolvCAjij5NJZRCmnDU2.nXG9oGw68G'
+Log files location: ./logs/duct_
+Wall Clock Time: 17.493 sec
+Memory Peak Usage (RSS): 579.7 MB
+Memory Average Usage (RSS): 233.7 MB
+Virtual Memory Peak Usage (VSZ): 1.1 TB
+Virtual Memory Average Usage (VSZ): 308.9 GB
+Memory Peak Percentage: 3.10%
+Memory Average Percentage: 1.14%
+CPU Peak Usage: 414.50%
+Average CPU Usage: 89.93%
+
