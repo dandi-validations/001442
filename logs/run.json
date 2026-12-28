@@ -1,0 +1,29 @@
+{
+  "exit_code": 0,
+  "timed_out": false,
+  "started_at": "2026-12-28T17:09:59+00:00",
+  "finished_at": "2026-12-28T17:10:25+00:00",
+  "host": {
+    "python": "3.14.11",
+    "platform": "Linux-7.0.0-1021-aws-x86_64-with-glibc2.43"
+  },
+  "github_actions": {
+    "repository": "dandi-validations/001442",
+    "run_id": "52343615046",
+    "run_attempt": "1",
+    "workflow": "Validate",
+    "event_name": "workflow_dispatch",
+    "sha": "624d05cdad1007bf9409f0d18befce9e2001e831",
+    "runner_name": "GitHub Actions 1000005038",
+    "runner_os": "Linux",
+    "runner_arch": "X64",
+    "image_os": "ubuntu26",
+    "image_version": "20261214.36.1",
+    "run_url": "https://github.com/dandi-validations/001442/actions/runs/52343615046"
+  },
+  "memory": {
+    "limit_bytes": 14315880448,
+    "peak_bytes": 3507109888,
+    "oom_kills": 0
+  }
+}
